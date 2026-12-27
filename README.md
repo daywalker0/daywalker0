@@ -103,7 +103,7 @@ Vue.js (2/3), Nuxt.js, React и Next.js на фронте, Laravel и Python н�
 ## Опыт работы
 
 - **Braind** (2026 — сейчас) — Senior Frontend Developer. Клиентские проекты на Nuxt 2/3/4, Vue 3 и Bitrix: e-commerce, B2B-порталы, промо-сайты.
-- **Аккорд Диджитал** (2022 — сейчас) — Ведущий Frontend-разработчик. Vue 2/3, Nuxt, WebRTC, AI-аватары, Chrome Extension, HTML-письма.
+- **Boson Group** (2022 — сейчас) — Ведущий Frontend-разработчик. Vue 2/3, Nuxt, WebRTC, AI-аватары, Chrome Extension, HTML-письма.
 - **Крупная технологическая компания (NDA)** (2025 — 2026) — Ведущий Frontend-разработчик. ERP-система с нуля на Vue 3 и TypeScript.
 - **7 ветров** (2021 — 2022) — Frontend-разработчик. Сервис бронирования, агрегатор ломбардов, платформа вебинаров.
 - **МДС-Трейд** (2020 — 2021) — Web-разработчик. Интернет-магазин mds-shop.ru, лендинг ams-medical.ru.
